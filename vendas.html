@@ -61,6 +61,8 @@ h2 em{font-style:italic;color:var(--olive)}
   box-shadow:0 10px 24px rgba(72,80,43,.30),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .15s,background .15s}
 .btn:active{transform:scale(.98)}
 .btn:hover{background:var(--olive-strong)}
+.btn-sec{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;padding:12px 22px;border:1.5px solid var(--olive);border-radius:999px;color:var(--olive-strong);font-weight:700;font-size:15px;text-decoration:none;background:transparent}
+.barra .btn-sec{flex:1;margin-top:0;padding:12px 8px;font-size:14.5px;white-space:nowrap;background:var(--surface)}
 .btn svg{width:18px;height:18px;flex:none}
 .cta-box{text-align:center;margin-top:28px}
 .cta-note{margin-top:13px;font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center}
@@ -269,6 +271,7 @@ src="https://www.facebook.com/tr?id=338907870396714&ev=PageView&noscript=1"/></n
   <div class="cta-box">
     <a class="btn" href="https://pay.cakto.com.br/32v543w" data-comprar="anual">Quero meu acesso
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <br><a class="btn-sec" href="https://pay.cakto.com.br/o9etuie_1482627" data-comprar="mensal">Prefiro o mensal · R$ 19,90/mês</a>
     <p class="cta-note">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>7 dias de garantia</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Android e iPhone</span>
@@ -415,19 +418,19 @@ src="https://www.facebook.com/tr?id=338907870396714&ev=PageView&noscript=1"/></n
   <div class="planos">
     <div class="plano">
       <p class="nome">Mensal</p>
-      <p class="valor"><span data-preco="mensal"></span><small>/mês</small></p>
+      <p class="valor"><span data-preco="mensal">R$ 19,90</span><small>/mês</small></p>
       <p class="equiv">Para conhecer no seu ritmo, mês a mês.</p>
       <a class="btn" href="https://pay.cakto.com.br/o9etuie_1482627" data-comprar="mensal">Assinar o mensal</a>
     </div>
     <div class="plano destaque">
       <span class="selo">Mais vantajoso</span>
       <p class="nome">Anual</p>
-      <p class="valor"><span data-preco="anual"></span><small>/ano</small></p>
-      <p class="equiv">Equivale a <span data-preco="anual-mes"></span> por mês — <strong>menos de R$ 0,70 por dia</strong> no plano anual.</p>
+      <p class="valor"><span data-preco="anual">R$ 97,00</span><small>/ano</small></p>
+      <p class="equiv">Equivale a <span data-preco="anual-mes">R$ 8,08</span> por mês — <strong>menos de R$ 0,70 por dia</strong> no plano anual.</p>
       <a class="btn" href="https://pay.cakto.com.br/32v543w" data-comprar="anual">Assinar o anual</a>
     </div>
   </div>
-  <p class="preco-nota">O anual sai <strong data-preco="economia"></strong> mais barato do que pagar mês a mês durante um ano. Cancele quando quiser; o acesso vale até o fim do período já pago.</p>
+  <p class="preco-nota">O anual sai <strong data-preco="economia">59%</strong> mais barato do que pagar mês a mês durante um ano. Cancele quando quiser; o acesso vale até o fim do período já pago.</p>
 </section>
 
 <!-- ════════ GARANTIA ════════ -->
@@ -515,7 +518,7 @@ src="https://www.facebook.com/tr?id=338907870396714&ev=PageView&noscript=1"/></n
     <details>
       <summary>Qual plano vale mais a pena?
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9.5 6 6 6-6"/></svg></summary>
-      <p class="resp">Os dois dão acesso ao Lectio inteiro. O anual (<span data-preco="anual"></span>) equivale a <span data-preco="anual-mes"></span> por mês — menos de R$ 0,70 por dia. O mensal (<span data-preco="mensal"></span>/mês) é para quem prefere ir mês a mês.</p>
+      <p class="resp">Os dois dão acesso ao Lectio inteiro. O anual (<span data-preco="anual">R$ 97,00</span>) equivale a <span data-preco="anual-mes">R$ 8,08</span> por mês — menos de R$ 0,70 por dia. O mensal (<span data-preco="mensal">R$ 19,90</span>/mês) é para quem prefere ir mês a mês.</p>
     </details>
   </div>
 </section>
@@ -534,7 +537,7 @@ src="https://www.facebook.com/tr?id=338907870396714&ev=PageView&noscript=1"/></n
     <a class="btn" href="https://pay.cakto.com.br/32v543w" data-comprar="anual">Quero meu acesso
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="cta-note simples">
-      <span><span data-preco="mensal"></span>/mês ou <span data-preco="anual"></span>/ano</span>
+      <span><span data-preco="mensal">R$ 19,90</span>/mês ou <span data-preco="anual">R$ 97,00</span>/ano</span>
       <span>7 dias de garantia incondicional</span>
     </p>
   </div>
@@ -554,10 +557,11 @@ src="https://www.facebook.com/tr?id=338907870396714&ev=PageView&noscript=1"/></n
 <div class="barra" id="barra" aria-hidden="true">
   <div class="barra-in">
     <div class="preco-mini">
-      <b><span data-preco="anual"></span>/ano</b>
-      <span>ou <span data-preco="mensal"></span>/mês</span>
+      <b><span data-preco="anual">R$ 97,00</span>/ano</b>
+      <span>ou <span data-preco="mensal">R$ 19,90</span>/mês</span>
     </div>
-    <a class="btn" href="https://pay.cakto.com.br/32v543w" data-comprar="anual" tabindex="-1">Quero meu acesso</a>
+    <a class="btn-sec" href="https://pay.cakto.com.br/o9etuie_1482627" data-comprar="mensal" tabindex="-1">Mensal R$ 19,90</a>
+    <a class="btn" href="https://pay.cakto.com.br/32v543w" data-comprar="anual" tabindex="-1">Anual R$ 97</a>
   </div>
 </div>
 
@@ -599,7 +603,7 @@ const CONFIG = {
       const mostrar = !entries[0].isIntersecting;
       barra.classList.toggle("on", mostrar);
       barra.setAttribute("aria-hidden", String(!mostrar));
-      barra.querySelector("[data-comprar]").tabIndex = mostrar ? 0 : -1;
+      barra.querySelectorAll("[data-comprar]").forEach(b => b.tabIndex = mostrar ? 0 : -1);
     }, { rootMargin: "-40% 0px 0px 0px" }).observe(hero);
   }
 })();
